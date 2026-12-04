@@ -81,6 +81,7 @@ android {
 
     sourceSets {
         main {
+            java.srcDirs += '../common_java'
             res.srcDirs += '../common_res/res'
             assets.srcDirs += '../common_assets/assets'
         }

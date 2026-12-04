@@ -11,6 +11,12 @@ android {
         targetSdkVersion 28
     }
 
+    sourceSets {
+        main {
+            java.srcDirs += '../common_player_java'
+        }
+    }
+
     buildTypes {
         debug {
             ndk {
