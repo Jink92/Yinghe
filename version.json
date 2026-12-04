@@ -1,6 +1,14 @@
 {
-  "versionCode": 5,
-  "versionName": "1.1.6",
-  "updateMsg": "更新说明：\n1. 修复直播卡死重启（IJK/EXO 播放器异步串行释放）\n2. 优化直播换源稳定性",
-  "apkUrl": "https://tv.jink.top/tvbox/releases/tv/TvBox_v1.1.6.apk"
+  "tv": {
+    "versionCode": 42,
+    "versionName": "1.4.0",
+    "updateMsg": "更新说明：\n1. 播放器升级并统一到 ExoPlayer 2.19.1\n2. 优化 HLS 直播/点播的容错与换源稳定性\n3. 播放进度条与拖动圆点统一为主题蓝\n4. 清理重复播放器模块，版本号统一为 1.4.0",
+    "apkUrl": "https://tv.jink.top/tvbox/releases/tv/TvBox_v1.4.0.apk"
+  },
+  "mobile": {
+    "versionCode": 42,
+    "versionName": "1.4.0",
+    "updateLog": "更新说明：\n1. 播放器升级并统一到 ExoPlayer 2.19.1\n2. 保留 ffmpeg 音频解码与音轨/字幕名称显示\n3. 优化 HLS 直播/点播的容错与换源稳定性\n4. 清理重复播放器模块，版本号统一为 1.4.0",
+    "url": "https://tv.jink.top/tvbox/releases/mobile/Yinghe_mobile_v1.4.0.apk"
+  }
 }
