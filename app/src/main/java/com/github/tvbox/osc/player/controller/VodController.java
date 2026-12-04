@@ -26,6 +26,7 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.annotation.NonNull;
+import androidx.core.content.ContextCompat;
 import androidx.recyclerview.widget.DiffUtil;
 
 import com.chad.library.adapter.base.BaseQuickAdapter;
@@ -1870,7 +1871,7 @@ public class VodController extends BaseController {
             fillPaint.setColor(Color.WHITE);
             strokePaint.setStyle(Paint.Style.STROKE);
             strokePaint.setStrokeWidth(strokeWidth);
-            strokePaint.setColor(Color.parseColor("#FF4081"));
+            strokePaint.setColor(ContextCompat.getColor(context, R.color.color_1890FF));
         }
 
         @Override
