@@ -167,8 +167,8 @@ public class ExoPlayer extends ExoMediaPlayer {
     }
 
     private boolean isCurrentTrackSelected(Format format, int trackType) {
-        if (mInternalPlayer == null) return false;
-        Tracks tracks = mInternalPlayer.getCurrentTracks();
+        if (mMediaPlayer == null) return false;
+        Tracks tracks = mMediaPlayer.getCurrentTracks();
         for (Tracks.Group group : tracks.getGroups()) {
             if (group.getType() != trackType || !group.isSelected()) continue;
             for (int i = 0; i < group.length; i++) {
